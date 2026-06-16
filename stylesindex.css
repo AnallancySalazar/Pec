@@ -1,0 +1,76 @@
+/* Diseño general */
+body{
+    font-family: Verdana, Geneva, sans-serif;
+    margin: 0;
+    background-color: #fff6f8;
+    color: #444;
+}
+
+/* Encabezado */
+header{
+    background-color: #b85c7a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Menú */
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 10px;
+}
+
+/* Links */
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hover */
+nav ul li a:hover{
+    color: #ffe4ec;
+}
+
+/* Secciones */
+section{
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* Títulos */
+h1, h2{
+    text-align: center;
+}
+
+/* Imágenes */
+img{
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+/* Listas */
+ul{
+    padding-left: 20px;
+}
+
+/* Enlaces generales */
+a{
+    color: #b85c7a;
+    font-weight: bold;
+}
+
+/* Footer */
+footer{
+    background-color: #444;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
